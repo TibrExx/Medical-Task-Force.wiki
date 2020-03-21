@@ -10,6 +10,7 @@ Taken from http://www.medi-jobs.de/medizinische-berufe/
 * Hebamme
 * Heilerziehungspfleger/in (HEP)
 * Medizinische Fachangestellte - MFA (Arzthelferin)
+* Notfallsanitäter/in
 * Operationstechnischer Assistent/in (OTA)
 * Rettungsassistent/in
 * Rettungssanitäter/in
