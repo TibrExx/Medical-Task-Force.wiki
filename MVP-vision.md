@@ -4,9 +4,10 @@
 * User registration: (step by step dialog) 
 * * location (PLZ mandatory, full address optional)
 * * Name
-* * medical qualifiaction (predefined enum + free text "other")
+* * medical qualification (predefined enum + free text "other")
 * * available time (weekends, hours/week, etc) 
 * * last time active?
+* * Phone? mandatory?
 * * mobility (car available / how far would you be willing to travel?)
 * * [optional] expected compensation? 
 * * [optional] skills? 
@@ -19,5 +20,13 @@
 
 * Managed accounts (for Hospital admin/authorities)
 * * simple basic auth super user?
+* * [ideas] gap text with categories drop downs 
+* * Table -> detailed view
+* * flag inactive/unavailable users
+* * report user -> shadow ban 
+* * Primary contact through phone, 
+* * additional email
+* * [optional] PN 
+
 * * [optional] invite links 
 * * link with google account 
