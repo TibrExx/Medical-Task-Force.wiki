@@ -28,6 +28,7 @@
 * * Primary contact through phone, 
 * * additional email
 * * [optional] PN 
+* * [optional] SMS service (sms77.io)
 
 * * [optional] invite links 
 * * link with google account 
