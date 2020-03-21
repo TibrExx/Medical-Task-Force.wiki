@@ -1,6 +1,6 @@
 Taken from http://www.medi-jobs.de/medizinische-berufe/
 
-Relevant for Phase 1
+# Relevant for Phase 1
 * Altenpfleger/in
 * Altenpflegehelfer/in
 * Arzt
@@ -14,8 +14,7 @@ Relevant for Phase 1
 * Rettungsassistent/in
 * Rettungssanitäter/in
 * Rettungshelfer
-
-Not relevant for Phase one but maybe later
+# Not relevant for Phase one but maybe later
 * Apotheker/in
 * Ergotherapeut/in
 * Heilpraktiker/in
